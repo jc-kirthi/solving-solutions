@@ -7,6 +7,7 @@ class Solution {
             if (a.containsKey(target - numbers[i])) {
                 r[0]= a.get(target - numbers[i])+1;
                 r[1]=i+1;
+                break;
             }
             a.put(numbers[i], i);
         }
