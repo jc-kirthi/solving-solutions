@@ -358,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/jc-kirthi/solving-solutions/tree/master/0175-combine-two-tables) |
 | [0577-employee-bonus](https://github.com/jc-kirthi/solving-solutions/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/jc-kirthi/solving-solutions/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
