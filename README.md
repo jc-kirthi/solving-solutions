@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/jc-kirthi/solving-solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/jc-kirthi/solving-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jc-kirthi/solving-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/jc-kirthi/solving-solutions/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/jc-kirthi/solving-solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/jc-kirthi/solving-solutions/tree/master/0415-add-strings) |
 | [0523-continuous-subarray-sum](https://github.com/jc-kirthi/solving-solutions/tree/master/0523-continuous-subarray-sum) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/jc-kirthi/solving-solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/jc-kirthi/solving-solutions/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
